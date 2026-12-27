@@ -7,12 +7,12 @@ A read-only system monitor for the terminal. It shows CPU, memory, disk, network
 With [Homebrew](https://brew.sh), on a Mac or on Linux:
 
 ```sh
-brew install chpecson/bleed/bleed
+brew install chpecson/blood/bleed
 ```
 
 Then run `bleed`. To update it later, run `brew upgrade bleed`.
 
-Without Homebrew, get an installer from the [latest release](https://github.com/chpecson/homebrew-bleed/releases/latest).
+Without Homebrew, get an installer from the [latest release](https://github.com/chpecson/homebrew-blood/releases/latest).
 
 | System | Needs |
 |---|---|
