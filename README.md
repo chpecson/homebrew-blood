@@ -1,6 +1,6 @@
 # bleed
 
-A read-only system monitor for the terminal. It shows CPU, memory, disk, network and processes with live graphs, and comes with Ghostty's 819 themes.
+A read-only system monitor for the terminal. It shows CPU, memory, disk, network and processes with live graphs, and comes with 262 of Ghostty's themes.
 
 ## Install
 
@@ -24,8 +24,10 @@ Without Homebrew, get an installer from the [latest release](https://github.com/
 | Key | Does |
 |---|---|
 | `↑` `↓` | Move through the processes |
-| `s` | Change the sort order |
+| `-` `+` | Update more or less often |
+| `o` | Change the sort order |
 | `t` | Choose a theme |
+| `s` | Open the settings and the theme credits |
 | `q` | Quit |
 
-This repository has the downloads and the Homebrew package. `LICENSES.txt` in each release has the licenses of the software that bleed uses.
+This repository has the downloads and the Homebrew package. `LICENSES.txt` in each release has the licenses of the themes and the software that bleed uses.
