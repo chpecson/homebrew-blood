@@ -8,8 +8,8 @@ class Bleed < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/chpecson/homebrew-blood/releases/download/v0.3.1/bleed-0.3.1-macos-arm64.tar.gz"
-      sha256 "ed44eebc32ab075533a01e8a4435646899880725411f7ae93183eeaabb5d5828"
+      url "https://github.com/chpecson/homebrew-blood/releases/download/v0.4.0/bleed-0.4.0-macos-arm64.tar.gz"
+      sha256 "0c1557dd5812a18255c856ce44645f89587cacbb00c24c625809159bddcd278c"
     end
   end
 
@@ -17,8 +17,8 @@ class Bleed < Formula
     depends_on arch: :x86_64
 
     on_intel do
-      url "https://github.com/chpecson/homebrew-blood/releases/download/v0.3.1/bleed-0.3.1-linux-x64.tar.gz"
-      sha256 "35c083992d6d4ffe848c512c327b13eaf17d10ad95cee4e1553cc9072d6c2f4f"
+      url "https://github.com/chpecson/homebrew-blood/releases/download/v0.4.0/bleed-0.4.0-linux-x64.tar.gz"
+      sha256 "81984db10ba8aa8198a9d3fd52bc40f89ab83e805ad533c560347c73927fb8fe"
     end
   end
 
