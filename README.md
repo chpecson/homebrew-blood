@@ -28,7 +28,7 @@ Without Homebrew, get an installer from the [latest release](https://github.com/
 | `/` | Search the apps and processes |
 | `-` `+` | Update more or less often |
 | `o` | Change the sort order |
-| `s` | Open the settings: themes, their credits, and which boxes to show |
+| `s` | Open the settings: themes, their credits, and which graphs and boxes to show |
 | `q` | Quit |
 
 This repository has the downloads and the Homebrew package. `LICENSES.txt` in each release has the licenses of the themes and the software that bleed uses.
