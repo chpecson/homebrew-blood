@@ -1,6 +1,6 @@
 # bleed
 
-A read-only system monitor for the terminal. It shows CPU, memory, disk, network and processes with live graphs, and comes with 262 of Ghostty's themes.
+A read-only system monitor for the terminal. It shows CPU, memory, disk, network and processes with live graphs, and comes with 262 terminal themes.
 
 ## Install
 
