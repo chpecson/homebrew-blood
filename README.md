@@ -23,7 +23,8 @@ Without Homebrew, get an installer from the [latest release](https://github.com/
 
 | Key | Does |
 |---|---|
-| `↑` `↓` | Move through the processes |
+| `↑` `↓` | Move through the apps |
+| `enter` `esc` | Go to the selected app's processes, and back |
 | `/` | Search the processes |
 | `-` `+` | Update more or less often |
 | `o` | Change the sort order |
