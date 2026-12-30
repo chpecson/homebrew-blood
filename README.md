@@ -27,6 +27,7 @@ Without Homebrew, get an installer from the [latest release](https://github.com/
 | `enter` `esc` | Go to the selected app's processes, and back |
 | `/` | Search the apps and processes |
 | `-` `+` | Update more or less often |
+| `d` | Show the next disk |
 | `o` | Change the sort order |
 | `s` | Open the settings: themes, their credits, and which graphs and boxes to show |
 | `q` | Quit |
