@@ -32,4 +32,6 @@ Without Homebrew, get an installer from the [latest release](https://github.com/
 | `s` | Open the settings: themes, their credits, and which graphs and boxes to show |
 | `q` | Quit |
 
+bleed remembers your settings in `~/.config/bleed/settings.json`. Delete that file to go back to the defaults.
+
 This repository has the downloads and the Homebrew package. `LICENSES.txt` in each release has the licenses of the themes and the software that bleed uses.
